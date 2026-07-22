@@ -24,6 +24,3 @@ Users can interact naturally using hand movements, voice commands, and eye track
 
 ---
 
-## 🖼️ Concept Preview
-
-(Add your image here)
